@@ -1,6 +1,6 @@
 # Sovereign debt sustainability analysis
 
-![CI](https://github.com/narasimhamungi/sovereign-dsa-lab/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/narasimhamungi/sovereign-debt-sustainability/actions/workflows/ci.yml/badge.svg)
 
 Public debt dynamics for a sovereign: the debt-to-GDP projection with a foreign-currency share, the standard decomposition of each year's change, one-standard-deviation shocks, and a fan chart that keeps the historical co-movement of the shocks. The model is checked line by line against a published IMF debt-decomposition table for Costa Rica.
 
